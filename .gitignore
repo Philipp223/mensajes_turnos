@@ -1,0 +1,14 @@
+# uv / Python defaults
+.venv/
+__pycache__/
+*.pyc
+.env
+.cache/
+.data/
+
+# Streamlit
+.streamlit/
+
+# OS
+Thumbs.db
+.DS_Store
